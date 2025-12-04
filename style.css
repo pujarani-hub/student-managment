@@ -1,0 +1,14 @@
+body {
+    font-family: Arial, sans-serif;
+    height: 200vh;
+    margin: 20px;
+    padding: 5px;
+    background-color: #03f2fa;
+    color: #861616;
+
+}
+div.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
